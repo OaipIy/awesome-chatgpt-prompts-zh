@@ -13,6 +13,16 @@ ChatGPT模型是由[OpenAI](https://openai.com/)训练的大型语言模型，�
 
 只需使用 README.md 文件中的提示作为 ChatGPT 的输入。您还可以使用此文件中的提示作为创建您自己的提示的灵感。
 
+## 中文界面
+
+在浏览器里打开 [web/index.html](./web/index.html)，可以搜索、按分类筛选，并一键复制提示词。本地预览：
+
+```bash
+python3 -m http.server 8000 --directory web
+```
+
+然后访问 `http://127.0.0.1:8000/`。提示词数据由 `scripts/build_prompts.py` 从本文件生成。
+
 **朋友的CHATGPT成品帐号：[购买](https://fk.fq.mk/?cid=0&tid=1)**
 
 **[在 GitHub 上查看](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)**
